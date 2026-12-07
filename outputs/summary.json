@@ -1,0 +1,23 @@
+{
+  "Random": {
+    "episodes": 100,
+    "final_success_percent": 2.0,
+    "ever_success_percent": 25.0,
+    "mean_final_error_m": 0.22032276346295615,
+    "std_final_error_m": 0.08806025357678315
+  },
+  "Expert": {
+    "episodes": 100,
+    "final_success_percent": 100.0,
+    "ever_success_percent": 100.0,
+    "mean_final_error_m": 0.0018075826891317546,
+    "std_final_error_m": 0.004430899212162081
+  },
+  "BC": {
+    "episodes": 100,
+    "final_success_percent": 100.0,
+    "ever_success_percent": 100.0,
+    "mean_final_error_m": 0.001734454124567614,
+    "std_final_error_m": 0.004454495118936495
+  }
+}
